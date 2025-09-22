@@ -1,0 +1,33 @@
+/* Custom utility classes for the astrology bracelets theme */
+.text-cosmic-purple {
+  color: hsl(262.1 83.3% 57.8%);
+}
+
+.bg-cosmic-purple {
+  background-color: hsl(262.1 83.3% 57.8%);
+}
+
+.border-cosmic-purple {
+  border-color: hsl(262.1 83.3% 57.8%);
+}
+
+.gradient-cosmic {
+  background: linear-gradient(135deg, hsl(262.1 83.3% 57.8%) 0%, hsl(280 100% 70%) 100%);
+}
+
+/* Zodiac-themed colors */
+.text-fire-sign {
+  color: hsl(0 100% 60%);
+}
+
+.text-earth-sign {
+  color: hsl(120 60% 40%);
+}
+
+.text-air-sign {
+  color: hsl(200 100% 60%);
+}
+
+.text-water-sign {
+  color: hsl(240 100% 60%);
+}
